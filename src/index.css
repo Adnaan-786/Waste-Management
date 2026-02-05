@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0fdf4 0%, #eff6ff 100%);
+}
+
+@layer components {
+  .card-hover {
+    @apply transition-all duration-300 ease-in-out hover:shadow-xl hover:-translate-y-1;
+  }
+  
+  .gradient-header {
+    background: linear-gradient(135deg, #7c3aed 0%, #3b82f6 50%, #06b6d4 100%);
+  }
+  
+  .stat-card {
+    @apply bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-white/50;
+  }
+  
+  .feature-card {
+    @apply bg-white rounded-2xl p-6 shadow-lg border border-gray-100 card-hover;
+  }
+  
+  .nav-tab {
+    @apply px-4 py-3 text-sm font-medium rounded-lg transition-all duration-200;
+  }
+  
+  .nav-tab-active {
+    @apply bg-eco-500 text-white shadow-md;
+  }
+  
+  .nav-tab-inactive {
+    @apply text-gray-600 hover:bg-gray-100;
+  }
+}
